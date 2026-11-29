@@ -5,6 +5,10 @@ external extension ABI `katl-extension-1` (ADR-020 in
 [katl-dev/katl](https://github.com/katl-dev/katl)). The example extension is
 [dufs](extensions/dufs).
 
+The repository's recipes, workflows and scripts are MIT licensed (see
+[LICENSE](LICENSE)), and each built extension also carries the licenses of the
+upstream software it packages.
+
 ## Layout
 
 ```text
