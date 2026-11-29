@@ -1,0 +1,10 @@
+[Unit]
+Description=dufs file server
+
+[Service]
+ExecStart=/usr/bin/dufs --bind 127.0.0.1 --port 5000 %S/dufs
+DynamicUser=yes
+StateDirectory=dufs
+
+[Install]
+WantedBy=multi-user.target
