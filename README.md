@@ -14,8 +14,14 @@ upstream software it packages.
 ```text
 extensions/<name>/
   recipe.yaml                   what goes into the bundle, and its versions: list
-  rootfs/                       files copied into the bundle: usr/ to the sysext, etc/ to the confext
+  rootfs/                       files copied into the bundle: usr/ and opt/ to the sysext, etc/ to the confext
 ```
+
+An extension keeps its programs, libraries, data and licence texts under its
+private prefix, `/opt/katl/<name>`. The example installs `dufs` there, links it
+from `/usr/bin/dufs` in `rootfs/` so that it is a command on the node, and
+names it by its path under the prefix in its unit. Build software for that
+prefix, such as with `--prefix=/opt/katl/<name>`, rather than for `/usr`.
 
 ## Versions
 

@@ -3,7 +3,7 @@ kind: Extension
 name: dufs
 abi: katl-extension-1
 install:
-  - { from: main, path: dufs, to: /usr/bin/dufs }
+  - { from: main, path: dufs, to: /opt/katl/dufs/bin/dufs }
 versions:
   # renovate: datasource=github-releases packageName=sigoden/dufs depName=dufs extractVersion=^v(?<version>.+)$
   - version: "0.47.0"
